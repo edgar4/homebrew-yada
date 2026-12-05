@@ -1,28 +1,28 @@
 class Yada < Formula
   desc "Coding agent for your terminal"
   homepage "https://yada.edgar.co.ke"
-  version "0.10.1"
+  version "0.11.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/edgar4/yada/releases/download/v0.10.1/yada-darwin-arm64.tar.gz"
-      sha256 "0d85936b27895d02ad7d9c8d8af64b6d60f51526c0444d9ab8749c34d173ea34"
+      url "https://github.com/edgar4/yada/releases/download/v0.11.0/yada-darwin-arm64.tar.gz"
+      sha256 "faa231dbd23340c6efc509658ac331a4df52f50187226fdacabddee303eb158a"
     end
     on_intel do
-      url "https://github.com/edgar4/yada/releases/download/v0.10.1/yada-darwin-x64.tar.gz"
-      sha256 "a18051e8783598df4ac7443bd8718a2cabf352687827d47c45222eb642a52d00"
+      url "https://github.com/edgar4/yada/releases/download/v0.11.0/yada-darwin-x64.tar.gz"
+      sha256 "190f9fbc20706fcba3ac1dfbf58507f98ccdb2d4da32d10057ebb636751da848"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/edgar4/yada/releases/download/v0.10.1/yada-linux-arm64.tar.gz"
-      sha256 "7b49ab3083b9f1096786de32b18f76170b615dbce638e3591a6719f74a997cbb"
+      url "https://github.com/edgar4/yada/releases/download/v0.11.0/yada-linux-arm64.tar.gz"
+      sha256 "1d6d0daa5b4b9d917bc4ec2cd271bb6034800f0a72fb58d923ee2486e53af4f4"
     end
     on_intel do
-      url "https://github.com/edgar4/yada/releases/download/v0.10.1/yada-linux-x64.tar.gz"
-      sha256 "8e8e91647deab3a8e80cc23a6b4e55ae9e6e9cf696c4fa024cd731bf812cbcd6"
+      url "https://github.com/edgar4/yada/releases/download/v0.11.0/yada-linux-x64.tar.gz"
+      sha256 "853513fb8bfbd6c0d27c0bc648651011e291f7fc138cfc5346f2a5fbc35cdc74"
     end
   end
 
